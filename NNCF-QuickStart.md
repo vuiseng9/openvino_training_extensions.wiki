@@ -1,6 +1,6 @@
 # NNCF Quick Start
 
-## Installation
+### Installation
 ```
 cd ~
 git clone https://github.com/vuiseng9/openvino_training_extensions
@@ -10,9 +10,10 @@ pip install -e .
 # do verify installation, test import of nncf in ipython
 ```
 
-## Reproduce Examples
+### Reproduce Examples
 ```
-# Warning: some configs use mobilenetv2 name which doesn't have a corresponding pretrained model. Please change to mobilenet_v2
+# Warning: some configs use mobilenetv2 name which doesn't have a corresponding pretrained model. 
+# Please change to mobilenet_v2
 
 cd ${HOME}/openvino_training_extensions/pytorch_toolkit/nncf/examples/classification
 # Quantizing Mobilenet_v2
