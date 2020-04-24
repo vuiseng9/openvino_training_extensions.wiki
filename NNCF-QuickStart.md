@@ -16,6 +16,7 @@ pip install -e .
 # Please change to mobilenet_v2
 
 cd ${HOME}/openvino_training_extensions/pytorch_toolkit/nncf/examples/classification
+
 # Quantizing Mobilenet_v2
 python main.py \
     -m train \
